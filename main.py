@@ -74,9 +74,9 @@ def draw_bounding_box(
 
     draw.rectangle([x1, y1, x2, y2], outline="green", width=9)
 
-    to_draw.save("/home/torham/Pictures/detected_cat.png")
+    to_draw.save("detected_cat.png")
 
-    return "/home/torham/Pictures/detected_cat.png"
+    return "detected_cat.png"
 
 
 def main(pic_path: str, prompt: str = PROMPT) -> dict[str, str | float | int]:
